@@ -1,0 +1,1 @@
+{"dataset": "weinstock", "n_train_windows": 322086, "linear_fit_s": 3.4157016277313232, "proposed_fit_s": 3.0682077407836914, "proposed_infer_ms_per_forecast": 0.008552459839088698, "proposed_params": 1140, "n_features": 95}

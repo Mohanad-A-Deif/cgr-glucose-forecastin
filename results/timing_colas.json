@@ -1,0 +1,1 @@
+{"dataset": "colas", "n_train_windows": 44273, "linear_fit_s": 0.3385758399963379, "proposed_fit_s": 0.4151158332824707, "proposed_infer_ms_per_forecast": 0.005496832040640024, "proposed_params": 1140, "n_features": 95}

@@ -1,0 +1,1 @@
+{"dataset": "iglu", "n_train_windows": 7026, "linear_fit_s": 1.524768590927124, "proposed_fit_s": 0.07996082305908203, "proposed_infer_ms_per_forecast": 0.029982490973039105, "proposed_params": 1140, "n_features": 95}

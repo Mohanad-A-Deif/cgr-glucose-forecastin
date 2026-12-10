@@ -1,0 +1,1 @@
+{"dataset": "hall", "n_train_windows": 46860, "linear_fit_s": 0.3182637691497803, "proposed_fit_s": 0.36095547676086426, "proposed_infer_ms_per_forecast": 0.010797972363957973, "proposed_params": 1140, "n_features": 95}

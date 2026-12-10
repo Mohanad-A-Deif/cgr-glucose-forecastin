@@ -1,0 +1,1 @@
+{"dataset": "dubosson", "n_train_windows": 3607, "linear_fit_s": 0.10067176818847656, "proposed_fit_s": 0.035402536392211914, "proposed_infer_ms_per_forecast": 0.006566445032755534, "proposed_params": 1140, "n_features": 95}
