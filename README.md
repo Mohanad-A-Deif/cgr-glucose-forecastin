@@ -103,16 +103,15 @@ Notes for readers:
 
 ## Citation
 
-If you use this code, please cite the paper (details to be added on publication) and the GlucoBench benchmark:
+If you use this code or its results, please cite the accompanying paper:
 
-```
-@inproceedings{sergazinov2024glucobench,
-  title     = {GlucoBench: Curated List of Continuous Glucose Monitoring Datasets with Prediction Benchmarks},
-  author    = {Sergazinov, Renat and Chun, Elizabeth and Rogovchenko, Valeriya and Fernandes, Nathaniel and Kasman, Nicholas and Gaynanova, Irina},
-  booktitle = {International Conference on Learning Representations},
-  year      = {2024}
-}
-```
+> *Do Entropy and Fractal Descriptors Improve Glucose Forecasting? A Placebo-Controlled Evaluation and a Complexity-Gated Closed-Form Forecaster.*
+
+Full bibliographic details will be added here on publication.
+
+## Data source
+
+The datasets and the evaluation protocol come from the GlucoBench benchmark (Sergazinov et al., ICLR 2024, https://github.com/IrinaStatsLab/GlucoBench). Users of the data should acknowledge that source.
 
 ## License
 
